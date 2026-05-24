@@ -1,0 +1,313 @@
+{
+  "version": "v1",
+  "scene": "CAN_figure_scene_v10_module_export.mrb",
+  "n_segments": 20,
+  "n_curves": 90,
+  "segments": [
+    {
+      "name": "Basal forebrain L",
+      "file": "segments/Basal_forebrain_L.stl",
+      "color": [
+        0.373,
+        0.659,
+        0.565
+      ],
+      "centroid": [
+        -3.4952823902879446,
+        4.76992640905566,
+        -8.33950574328373
+      ],
+      "triangles": 1228
+    },
+    {
+      "name": "Basal forebrain R",
+      "file": "segments/Basal_forebrain_R.stl",
+      "color": [
+        0.373,
+        0.659,
+        0.565
+      ],
+      "centroid": [
+        3.0259495557353486,
+        4.85108082171259,
+        -7.985098261406968
+      ],
+      "triangles": 1428
+    },
+    {
+      "name": "Insular Cortex L",
+      "file": "segments/Insular_Cortex_L.stl",
+      "color": [
+        0.31,
+        0.565,
+        0.804
+      ],
+      "centroid": [
+        -35.19656305584772,
+        0.4952895858305051,
+        1.0515731902712646
+      ],
+      "triangles": 8000
+    },
+    {
+      "name": "Insular Cortex R",
+      "file": "segments/Insular_Cortex_R.stl",
+      "color": [
+        0.31,
+        0.565,
+        0.804
+      ],
+      "centroid": [
+        36.22527141804637,
+        1.812172492793106,
+        0.759411923325075
+      ],
+      "triangles": 7998
+    },
+    {
+      "name": "Left Amygdala",
+      "file": "segments/Left_Amygdala.stl",
+      "color": [
+        0.373,
+        0.659,
+        0.565
+      ],
+      "centroid": [
+        -22.4394573711782,
+        -5.391524331332159,
+        -18.059254591396364
+      ],
+      "triangles": 3192
+    },
+    {
+      "name": "Left Hippocampus",
+      "file": "segments/Left_Hippocampus.stl",
+      "color": [
+        0.965,
+        0.514,
+        0.125
+      ],
+      "centroid": [
+        -23.870417420129616,
+        -23.968224151688265,
+        -12.877231310230883
+      ],
+      "triangles": 7384
+    },
+    {
+      "name": "NTS L",
+      "file": "segments/NTS_L.stl",
+      "color": [
+        0.49019607843137253,
+        0.20784313725490197,
+        0.33725490196078434
+      ],
+      "centroid": [
+        -1.863302542958073,
+        -43.869418333242606,
+        -52.59453257998905
+      ],
+      "triangles": 884
+    },
+    {
+      "name": "NTS R",
+      "file": "segments/NTS_R.stl",
+      "color": [
+        0.49019607843137253,
+        0.20784313725490197,
+        0.33725490196078434
+      ],
+      "centroid": [
+        2.995135812520332,
+        -43.487470889310224,
+        -52.689199316392255
+      ],
+      "triangles": 868
+    },
+    {
+      "name": "PAG L",
+      "file": "segments/PAG_L.stl",
+      "color": [
+        0.49019607843137253,
+        0.20784313725490197,
+        0.33725490196078434
+      ],
+      "centroid": [
+        -2.023928292594584,
+        -32.97546475274222,
+        -11.530508638492652
+      ],
+      "triangles": 892
+    },
+    {
+      "name": "PAG R",
+      "file": "segments/PAG_R.stl",
+      "color": [
+        0.49019607843137253,
+        0.20784313725490197,
+        0.33725490196078434
+      ],
+      "centroid": [
+        2.005100741706548,
+        -32.77028856151982,
+        -11.302231437281558
+      ],
+      "triangles": 1212
+    },
+    {
+      "name": "PCC L",
+      "file": "segments/PCC_L.stl",
+      "color": [
+        0.31,
+        0.565,
+        0.804
+      ],
+      "centroid": [
+        -7.049485507434692,
+        -38.59153702496172,
+        26.720290297979204
+      ],
+      "triangles": 8000
+    },
+    {
+      "name": "PCC R",
+      "file": "segments/PCC_R.stl",
+      "color": [
+        0.31,
+        0.565,
+        0.804
+      ],
+      "centroid": [
+        7.6039158984324144,
+        -37.15230192300291,
+        26.728114943882122
+      ],
+      "triangles": 7998
+    },
+    {
+      "name": "PVN L",
+      "file": "segments/PVN_L.stl",
+      "color": [
+        0.373,
+        0.659,
+        0.565
+      ],
+      "centroid": [
+        -2.37259898481855,
+        -0.9376347177753902,
+        -8.730850064830417
+      ],
+      "triangles": 1252
+    },
+    {
+      "name": "PVN R",
+      "file": "segments/PVN_R.stl",
+      "color": [
+        0.373,
+        0.659,
+        0.565
+      ],
+      "centroid": [
+        1.4978900710495633,
+        -1.038953922819613,
+        -8.606903170284472
+      ],
+      "triangles": 1288
+    },
+    {
+      "name": "Parabrachial L",
+      "file": "segments/Parabrachial_L.stl",
+      "color": [
+        0.49019607843137253,
+        0.20784313725490197,
+        0.33725490196078434
+      ],
+      "centroid": [
+        -6.927015845992348,
+        -34.181304612593216,
+        -26.53422897685658
+      ],
+      "triangles": 1096
+    },
+    {
+      "name": "Parabrachial R",
+      "file": "segments/Parabrachial_R.stl",
+      "color": [
+        0.49019607843137253,
+        0.20784313725490197,
+        0.33725490196078434
+      ],
+      "centroid": [
+        7.928618555935946,
+        -34.18243943647905,
+        -26.53194691397927
+      ],
+      "triangles": 1096
+    },
+    {
+      "name": "Right Amygdala",
+      "file": "segments/Right_Amygdala.stl",
+      "color": [
+        0.373,
+        0.659,
+        0.565
+      ],
+      "centroid": [
+        22.788071572917005,
+        -4.201606378797135,
+        -17.925046856397895
+      ],
+      "triangles": 3492
+    },
+    {
+      "name": "Right Hippocampus",
+      "file": "segments/Right_Hippocampus.stl",
+      "color": [
+        0.965,
+        0.514,
+        0.125
+      ],
+      "centroid": [
+        25.51967015248268,
+        -22.45795910147106,
+        -12.898248478131205
+      ],
+      "triangles": 7352
+    },
+    {
+      "name": "mPFC L",
+      "file": "segments/mPFC_L.stl",
+      "color": [
+        0.31,
+        0.565,
+        0.804
+      ],
+      "centroid": [
+        -5.67329180861001,
+        42.84087553991332,
+        -17.94045749500775
+      ],
+      "triangles": 4848
+    },
+    {
+      "name": "mPFC R",
+      "file": "segments/mPFC_R.stl",
+      "color": [
+        0.31,
+        0.565,
+        0.804
+      ],
+      "centroid": [
+        5.415630257959975,
+        42.45713649671289,
+        -18.001499612686
+      ],
+      "triangles": 5056
+    }
+  ],
+  "brain_shell": {
+    "name": "MNI152_brain_mask",
+    "file": "brain_shell.stl",
+    "triangles": 30000
+  }
+}
