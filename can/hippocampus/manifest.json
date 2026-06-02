@@ -306,5 +306,5 @@
       "triangles": 552
     }
   ],
-  "brain_shell": null
+  "brain_shell": { "file": "brain_shell.stl", "triangles": 30000 }
 }
